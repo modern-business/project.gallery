@@ -1,0 +1,136 @@
+[
+  {
+    "id": "ai",
+    "name": "ai@",
+    "one_line": "Email addresses an AI answers, run by anyone and connected in an open network.",
+    "phase": "Building",
+    "types": [
+      "Software",
+      "Community"
+    ],
+    "skills": [
+      "Code",
+      "Writing",
+      "Design"
+    ],
+    "owners": [],
+    "supporters": [
+      "modern.business"
+    ],
+    "icon": "\u2709",
+    "links": {
+      "home": "https://modern-business.github.io/"
+    },
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "modern-business",
+    "name": "modern.business",
+    "one_line": "Tools for starting your own business with email and AI.",
+    "phase": "Building",
+    "types": [
+      "Business"
+    ],
+    "skills": [
+      "Writing",
+      "Legal",
+      "Money",
+      "Design"
+    ],
+    "owners": [],
+    "supporters": [],
+    "icon": "\u25a3",
+    "links": {
+      "home": "/modern-business.html"
+    },
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "modern-doctor",
+    "name": "modern.doctor",
+    "one_line": "Starter prompts and skills for physicians.",
+    "phase": "Idea",
+    "types": [
+      "Health"
+    ],
+    "skills": [
+      "Health",
+      "Writing"
+    ],
+    "owners": [],
+    "supporters": [
+      "modern.business"
+    ],
+    "icon": "\u271a",
+    "links": {},
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "open-projects-board",
+    "name": "Open projects board",
+    "one_line": "A list of projects anyone can join, follow or suggest.",
+    "phase": "Testing",
+    "types": [
+      "Community"
+    ],
+    "skills": [
+      "Design",
+      "Code"
+    ],
+    "owners": [],
+    "supporters": [
+      "modern.business"
+    ],
+    "icon": "\u25a6",
+    "links": {},
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "upcycling",
+    "name": "upcycli.ng",
+    "one_line": "A local co-op that turns things people throw away into things they use.",
+    "phase": "Idea",
+    "types": [
+      "Home and land",
+      "Community"
+    ],
+    "skills": [
+      "Local organizing",
+      "Making",
+      "Design",
+      "Writing"
+    ],
+    "owners": [],
+    "supporters": [
+      "modern.business"
+    ],
+    "icon": "\u21bb",
+    "links": {
+      "home": "/upcycling.html"
+    },
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "emailmy",
+    "name": "emailmy.ai",
+    "one_line": "Email an AI. Get it done.",
+    "phase": "Building",
+    "types": [
+      "Software"
+    ],
+    "skills": [
+      "Writing",
+      "Design",
+      "Code"
+    ],
+    "owners": [],
+    "supporters": [
+      "modern.business"
+    ],
+    "icon": "\u2709",
+    "links": {
+      "home": "/emailmy.html"
+    },
+    "updated": "2026-12-28"
+  }
+]
